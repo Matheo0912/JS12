@@ -1,5 +1,5 @@
 <div align="center">
-  <h1 align="center">JS10</h1>
+  <h1 align="center">JS12</h1>
     <h3>
       <a href="#">Lenke til prosjektet </a>
       <!-- https://github.com/roykenvgs/test -->
